@@ -1,0 +1,77 @@
+custom-shader = shaders/glow-rgbsplit-twitchy.glsl
+# custom-shader = shaders/glow.glsl
+# custom-shader = shaders/bloom.glsl
+# custom-shader = shaders/glitchy.glsl
+# custom-shader = shaders/in-game-crt.glsl
+# custom-shader = shaders/bettercrt.glsl
+# custom-shader = shaders/dither.glsl
+# custom-shader = shaders/tft.glsl
+# custom-shader = shaders/drunkard.glsl
+# custom-shader = shaders/water.glsl
+# custom-shader = shaders/mnoise.glsl
+# custom-shader = shaders/cursor_blaze.glsl
+
+# custom-shader = cursor/cursor_blaze_no_trail.glsl
+# custom-shader = cursor/cursor_blaze_tapered.glsl
+# custom-shader = cursor/cursor_blaze.glsl
+# custom-shader = cursor/cursor_frozen.glsl
+# custom-shader = cursor/cursor_smea_fade.glsl
+# custom-shader = cursor/cursor_smear.glsl
+# custom-shader = cursor/debug_cursor_animated.glsl
+# custom-shader = cursor/debug_cursor_static.glsl
+# custom-shader = cursor/manga_slash.glsl
+# custom-shader = cursor/WIP.glsl
+
+# custom-shader = gshaders/inside-the-matrix.glsl
+# custom-shader = gshaders/matrix-hallway.glsl
+
+# custom-shader = Fearless-Geek-Shaders-for-Ghostty/computer-glitchy-2.glsl
+# custom-shader = Fearless-Geek-Shaders-for-Ghostty/computer-glitchy-3.glsl
+# custom-shader = Fearless-Geek-Shaders-for-Ghostty/computer-glitchy-4.glsl
+# custom-shader = Fearless-Geek-Shaders-for-Ghostty/computer-glitchy.glsl
+# custom-shader = Fearless-Geek-Shaders-for-Ghostty/scanbars.glsl
+
+term=xterm-256color
+clipboard-read = allow
+clipboard-write = allow
+
+# map option as alt for macos
+macos-option-as-alt = true
+# macos-titlebar-style = hidden
+fullscreen = false
+window-width=120
+window-height=32
+# 默认复制选中的文本
+copy-on-select = clipboard
+
+font-family = Sarasa Term SC Nerd
+font-size = 15
+bold-is-bright = true
+# macos-non-native-fullscreen = true
+shell-integration = zsh
+shell-integration-features = no-cursor
+
+# theme = Dark Pastel
+theme = Monokai Remastered
+
+cursor-opacity = 0.7
+cursor-style = underline
+
+# macos-icon = blueprint
+# macos-icon = microchip
+macos-icon = glass
+# macos-icon = holographic
+# macos-icon = paper
+
+background-opacity=0.75
+
+# 使用默认文本编辑器进行搜索
+# 以下两条配置会把完整的窗口文本信息输出到文本编辑器
+# 将当前的窗口回滚文件（不包含当前屏幕文本信息）使用默认文本编辑器打开
+keybind = command+f=write_scrollback_file:open
+# 将当前屏幕文本信息使用默认文本编辑器打开
+keybind = command+f=write_screen_file:open
+# command + <- 切换上一个窗口
+keybind = command+left=previous_tab
+# command + -> 切换下一个窗口
+keybind = command+right=next_tab
